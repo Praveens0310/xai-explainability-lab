@@ -1,0 +1,59 @@
+{
+  "mlp_metrics": {
+    "test_accuracy": 0.9474,
+    "test_f1": 0.9583,
+    "n_train": 455,
+    "n_test": 114,
+    "n_features": 30,
+    "target_names": [
+      "malignant",
+      "benign"
+    ]
+  },
+  "shap_top_10": [
+    "mean concavity",
+    "mean concave points",
+    "worst smoothness",
+    "worst concavity",
+    "worst perimeter",
+    "radius error",
+    "worst concave points",
+    "worst radius",
+    "worst texture",
+    "worst area"
+  ],
+  "lime_explained_instances": 3,
+  "gradcam": {
+    "test_accuracy": 0.9611,
+    "examples": [
+      {
+        "test_index": 0,
+        "true_label": 7,
+        "predicted_label": 7,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.2727
+      },
+      {
+        "test_index": 1,
+        "true_label": 6,
+        "predicted_label": 6,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.3915
+      },
+      {
+        "test_index": 2,
+        "true_label": 3,
+        "predicted_label": 3,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.355
+      },
+      {
+        "test_index": 3,
+        "true_label": 7,
+        "predicted_label": 7,
+        "heatmap_max": 1.0,
+        "heatmap_mean": 0.2223
+      }
+    ]
+  }
+}

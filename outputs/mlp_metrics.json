@@ -1,0 +1,11 @@
+{
+  "test_accuracy": 0.9474,
+  "test_f1": 0.9583,
+  "n_train": 455,
+  "n_test": 114,
+  "n_features": 30,
+  "target_names": [
+    "malignant",
+    "benign"
+  ]
+}

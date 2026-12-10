@@ -1,0 +1,53 @@
+{
+  "method": "SHAP DeepExplainer on the MLP (malignant class)",
+  "n_background": 100,
+  "n_explained": 10,
+  "shap_values_shape_malignant": [
+    10,
+    30
+  ],
+  "mean_abs_shap_by_feature": {
+    "mean concavity": 1.8843,
+    "mean concave points": 1.7509,
+    "worst smoothness": 1.5907,
+    "worst concavity": 1.4036,
+    "worst perimeter": 1.239,
+    "radius error": 1.1451,
+    "worst concave points": 1.0534,
+    "worst radius": 0.9145,
+    "worst texture": 0.8897,
+    "worst area": 0.8893,
+    "worst fractal dimension": 0.8063,
+    "worst symmetry": 0.696,
+    "fractal dimension error": 0.6821,
+    "area error": 0.6589,
+    "perimeter error": 0.6287,
+    "mean fractal dimension": 0.5719,
+    "mean area": 0.5261,
+    "compactness error": 0.4752,
+    "mean perimeter": 0.4541,
+    "symmetry error": 0.4056,
+    "worst compactness": 0.3537,
+    "concavity error": 0.2948,
+    "mean compactness": 0.2825,
+    "mean symmetry": 0.2792,
+    "mean radius": 0.2608,
+    "mean smoothness": 0.2286,
+    "mean texture": 0.1964,
+    "smoothness error": 0.1394,
+    "texture error": 0.0843,
+    "concave points error": 0.0745
+  },
+  "top_10_features": [
+    "mean concavity",
+    "mean concave points",
+    "worst smoothness",
+    "worst concavity",
+    "worst perimeter",
+    "radius error",
+    "worst concave points",
+    "worst radius",
+    "worst texture",
+    "worst area"
+  ]
+}
